@@ -53,6 +53,14 @@ export default function Footer() {
           <p>
             &copy; {currentYear} {doctorInfo.siteName}. All rights reserved.
           </p>
+          <p className="mt-2">
+            Designed and developed by{' '}
+            <span className="text-slate-400">Sampath Kotala</span>
+            {' · '}
+            <a href="tel:+917901438449" className="transition-colors hover:text-primary-light">
+              Ph: 79014 38449
+            </a>
+          </p>
         </div>
       </div>
     </footer>
